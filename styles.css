@@ -480,6 +480,7 @@ button { font: inherit; }
 .oliver-card-footer p { margin: 0; color: var(--muted); font: 500 .69rem "Space Mono", monospace; }
 .oliver-card-footer > span { color: var(--accent); font-size: 1.25rem; }
 .card-action { flex: 0 0 auto; color: var(--accent); font: 700 .69rem "Space Mono", monospace; text-decoration: none; text-transform: uppercase; letter-spacing: .06em; }
+.card-actions { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
 .oliver-card-details { padding: 18px; }
 .oliver-card-details > p { margin: 0 0 20px; color: var(--muted); line-height: 1.7; }
 .mini-image-row { margin: 0 0 20px; }
